@@ -38,6 +38,6 @@ The objective is to evaluate advertising performance, understand customer engage
 ## Project Objective
 To analyse marketing campaign effectiveness, understand audience engagement and gain insights into advertising performance across Facebook and Instagram.
 
-Sandip Dubey
+
 
 **Project Tool:** Microsoft Power BI
