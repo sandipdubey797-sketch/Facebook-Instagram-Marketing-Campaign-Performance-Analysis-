@@ -33,12 +33,9 @@ The objective is to evaluate advertising performance, understand customer engage
 - Hourly click analysis
 - Ad type performance comparison
 
-<img width="1170" height="677" alt="Facebook-Instagram-Dashboard png" src="https://github.com/user-attachments/assets/e1668b34-d725-4a32-870e-9df822eb3943" />
-
-
 ## Project Objective
 To analyse marketing campaign effectiveness, understand audience engagement and gain insights into advertising performance across Facebook and Instagram.
 
 
+<img width="1170" height="677" alt="Facebook-Instagram-Dashboard png" src="https://github.com/user-attachments/assets/ee7a0e4b-ac40-4976-85ea-8bfca4d8630a" />
 
-**Project Tool:** Microsoft Power BI
