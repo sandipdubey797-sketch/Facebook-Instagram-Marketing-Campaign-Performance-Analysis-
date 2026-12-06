@@ -33,6 +33,7 @@ The objective is to evaluate advertising performance, understand customer engage
 - Hourly click analysis
 - Ad type performance comparison
 
+<img width="1170" height="677" alt="Facebook-Instagram-Dashboard png" src="https://github.com/user-attachments/assets/e1668b34-d725-4a32-870e-9df822eb3943" />
 
 
 ## Project Objective
