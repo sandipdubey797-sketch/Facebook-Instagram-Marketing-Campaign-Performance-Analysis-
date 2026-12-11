@@ -37,5 +37,4 @@ The objective is to evaluate advertising performance, understand customer engage
 To analyse marketing campaign effectiveness, understand audience engagement and gain insights into advertising performance across Facebook and Instagram.
 
 
-<img width="1170" height="677" alt="Facebook-Instagram-Dashboard png" src="https://github.com/user-attachments/assets/ee7a0e4b-ac40-4976-85ea-8bfca4d8630a" />
 
